@@ -1,0 +1,17 @@
+{
+  "name": "durak-online",
+  "version": "1.0.0",
+  "description": "Online 2-Spieler Durak mit Raumcode und Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
